@@ -1,0 +1,19 @@
+NETLIFY MOBILE DEPLOY SETTINGS
+
+Build command:
+npm run build
+
+Publish directory:
+.next
+
+Important: Netlify must detect Next.js and use @netlify/plugin-nextjs.
+This package already includes netlify.toml, .nvmrc and the plugin.
+
+Environment variables to add in Netlify:
+OPENAI_API_KEY=your OpenAI key
+ADZUNA_APP_ID=optional
+ADZUNA_APP_KEY=optional
+REED_API_KEY=optional
+JOOBLE_API_KEY=optional
+
+If you don't add job API keys, the site can deploy but job results will be limited.
